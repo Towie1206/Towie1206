@@ -2,7 +2,7 @@
   "login": "Towie1206",
   "level": 7,
   "overall": "B",
-  "overallPercentile": 0.8636516698803679,
+  "overallPercentile": 0.8638726262620797,
   "layout": "bento",
   "class": {
     "name": "Holy Knight",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 294,
+      "value": 296,
       "rank": "A",
-      "percentile": 0.8752318390407658
+      "percentile": 0.8761300879703884
     },
     {
       "code": "AGI",
@@ -76,7 +76,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 294
+      "value": 296
     },
     {
       "id": "unbroken",
@@ -151,7 +151,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 124
+      "value": 125
     },
     {
       "id": "daily-grinder",
@@ -166,12 +166,12 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 100
+      "value": 102
     },
     {
       "id": "boss-slayer",
       "tier": 1,
-      "value": 8
+      "value": 9
     },
     {
       "id": "escape-artist",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-03",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-01",
         "cleared": 2,
@@ -470,8 +475,9 @@
     "perfectDays": 10,
     "run": 0,
     "bestRun": 3,
-    "questsDone": 100,
+    "questsDone": 102,
     "bosses": [
+      "2026-11-30",
       "2026-11-23",
       "2026-11-16",
       "2026-11-09",
@@ -493,5 +499,5 @@
       "two-repos"
     ]
   },
-  "syncedAt": "2026-12-02T14:24:14.930Z"
+  "syncedAt": "2026-12-03T18:45:36.637Z"
 }
