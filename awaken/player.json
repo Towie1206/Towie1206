@@ -1,8 +1,8 @@
 {
   "login": "Towie1206",
   "level": 7,
-  "overall": "B",
-  "overallPercentile": 0.8696763387395062,
+  "overall": "A",
+  "overallPercentile": 0.8725913621647561,
   "layout": "bento",
   "class": {
     "name": "Holy Knight",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 332,
+      "value": 333,
       "rank": "A",
-      "percentile": 0.8906620981561305
+      "percentile": 0.8910258908981977
     },
     {
       "code": "AGI",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 13,
+      "value": 14,
       "rank": "S",
-      "percentile": 0.9697425344997549
+      "percentile": 0.9762310688639344
     },
     {
       "code": "LUK",
@@ -50,11 +50,11 @@
   ],
   "events": [
     {
-      "kind": "achievement",
-      "subject": "boss-slayer",
-      "from": "1",
-      "to": "2",
-      "at": "2026-12-11T08:27:57.674Z"
+      "kind": "overall",
+      "subject": "Overall rank",
+      "from": "B",
+      "to": "A",
+      "at": "2026-12-18T21:04:10.718Z"
     }
   ],
   "achievements": [
@@ -76,7 +76,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 332
+      "value": 333
     },
     {
       "id": "unbroken",
@@ -101,7 +101,7 @@
     {
       "id": "gate-opener",
       "tier": 1,
-      "value": 12
+      "value": 13
     },
     {
       "id": "raider",
@@ -151,12 +151,12 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 138
+      "value": 139
     },
     {
       "id": "daily-grinder",
       "tier": 1,
-      "value": 19
+      "value": 20
     },
     {
       "id": "perfect-week",
@@ -166,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 139
+      "value": 142
     },
     {
       "id": "boss-slayer",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-18",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-12-17",
         "cleared": 3,
@@ -480,17 +485,12 @@
         "date": "2026-10-19",
         "cleared": 1,
         "total": 3
-      },
-      {
-        "date": "2026-10-18",
-        "cleared": 2,
-        "total": 3
       }
     ],
-    "perfectDays": 19,
-    "run": 1,
+    "perfectDays": 20,
+    "run": 2,
     "bestRun": 5,
-    "questsDone": 139,
+    "questsDone": 142,
     "bosses": [
       "2026-12-14",
       "2026-12-07",
@@ -516,5 +516,5 @@
       "two-repos"
     ]
   },
-  "syncedAt": "2026-12-17T21:07:22.801Z"
+  "syncedAt": "2026-12-18T21:04:10.718Z"
 }
